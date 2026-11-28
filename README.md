@@ -1,6 +1,5 @@
 # Mini-SOC-Wazuh
 Laboratorio SOC con Wazuh para monitorizacion y deteccion de eventos de seguridad
-# Mini SOC con Wazuh
 
 1. Introducción
 
@@ -142,7 +141,7 @@ Para verificar la instalación he comprobado:
 - La conexin entre el agente Debian y el servidor.
 - La recepción de eventos desde el equipo monitorizado.
   
-- ## 7.Pruebas de seguridad realizadas
+ ## 7.Pruebas de seguridad realizadas
 
 Una vez que el servidor Wazuh y el agente Debian estuvieron funcionando correctamente,realice varias pruebas controladas para comprobar la capacidad de monitorizacion y deteccion del laboratorio.
 
