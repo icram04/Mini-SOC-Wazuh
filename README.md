@@ -149,19 +149,19 @@ Para verificar la instalación he comprobado:
 
 ### 12.2. Instalación de Wazuh
 
-![Instalación de Wazuh](capturas/03-instalacion-wazuh.png)
+![Instalación de Wazuh](capturas/04-instalacion-wazuh-exitosa.png)
 
 ### 12.3. Dashboard de Wazuh
 
-![Dashboard de Wazuh](capturas/05-dashboard.png)
+![Dashboard de Wazuh](capturas/07-status.wazuh-dashboard.png)
 
 ### 12.4. Agente Debian conectado
 
-![Agente Debian](capturas/06-agente-debian.png)
+![Agente Debian](capturas/08-agente-debian-conectado.png)
 
 ### 12.5. Detección de intentos SSH fallidos
 
-![Alertas SSH](capturas/08-alertas-ssh.png)
+![Alertas SSH](capturas/13-deteccion-fuerza-bruta-ssh.png)
 
 - ## 7.Pruebas de seguridad realizadas
 
