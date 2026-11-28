@@ -225,7 +225,6 @@ Como posibles ampliaciones del laboratorio,me gustaría:
 **Entorno:** VMware Workstation y GNS3
 
 ### 12. Evidencias del laboratorio
-
 ### 12.1. Topología de red
 [Topología del laboratorio](capturas/01-topologia-gns3.png)
 
