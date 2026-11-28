@@ -236,11 +236,11 @@ Como posibles ampliaciones del laboratorio,me gustaría:
 
 ### 12.3. Dashboard de Wazuh
 
-![Dashboard de Wazuh](capturas/07status.wazuh-dashboard.png)
+![Dashboard de Wazuh](capturas/07-status.wazuh-dashboard.png)
 
 ### 12.4. Agente Debian conectado
 
-![Agente Debian](capturas/06-agente-debian-conectado.png)
+![Agente Debian](capturas/08-agente-debian-conectado.png)
 
 ### 12.5. Detección de intentos SSH fallidos
 
