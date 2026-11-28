@@ -141,6 +141,27 @@ Para verificar la instalación he comprobado:
 - El estado del Wazuh Dashboard.
 - La conexin entre el agente Debian y el servidor.
 - La recepción de eventos desde el equipo monitorizado.
+- ## 12. Evidencias del laboratorio
+
+### 12.1. Topología de red
+
+![Topología del laboratorio](capturas/01-topologia.png)
+
+### 12.2. Instalación de Wazuh
+
+![Instalación de Wazuh](capturas/03-instalacion-wazuh.png)
+
+### 12.3. Dashboard de Wazuh
+
+![Dashboard de Wazuh](capturas/05-dashboard.png)
+
+### 12.4. Agente Debian conectado
+
+![Agente Debian](capturas/06-agente-debian.png)
+
+### 12.5. Detección de intentos SSH fallidos
+
+![Alertas SSH](capturas/08-alertas-ssh.png)
 
 - ## 7.Pruebas de seguridad realizadas
 
