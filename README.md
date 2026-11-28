@@ -145,7 +145,7 @@ Para verificar la instalación he comprobado:
 
 ### 12.1. Topología de red
 
-![Topología del laboratorio](capturas/01-topologia.png)
+![Topología del laboratorio](capturas/01-topologia-gns3.png)
 
 ### 12.2. Instalación de Wazuh
 
