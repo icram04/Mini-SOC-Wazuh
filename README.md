@@ -108,6 +108,7 @@ El router dispone de un servidor DHCP para la asignacion automatica de direccion
 ![Configuracion del servidor DHCP](capturas/26-mikrotik-dhcp.png)
 #### DHCP Leases
 La tabla DHCP Leases permite consultar las direcciones IP asignadas a los dispositivos de la red local y comprobar sus concesiones DHCP.
+![Asignaciones DHCP del router MikroTik](capturas/31-mikrotik-dhcp-leases.png)
 
 
 ### Configuracion NAT
