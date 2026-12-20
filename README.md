@@ -70,6 +70,9 @@ Pi-hole: servidor DNS local encargado de la resolucion de nombres y el filtrado 
 ### Esquema de la infraestructura
 
 
+                    ### Esquema de la infraestructura
+
+```text
                          INTERNET
                             |
                        MikroTik CHR
@@ -78,17 +81,20 @@ Pi-hole: servidor DNS local encargado de la resolucion de nombres y el filtrado 
                     RED 10.1.1.0/24
                             |
        +--------------------+--------------------+
-       |          |          |          |         |
+       |          |          |          |
+       |          |          |          |
   Wazuh Server  Debian 13  Kali Linux  Pi-hole
    10.1.1.20    10.1.1.10  10.1.1.40  10.1.1.254
-       |          |
-       |      Wazuh Agent
-       |          |
-       +--- Wazuh Manager
-                  |
-             Wazuh Indexer
-                  |
-            Wazuh Dashboard  
+       |
+       | 
+  Wazuh Manager
+       |
+  Wazuh Indexer
+       |
+  Wazuh Dashboard
+
+Debian 13 tiene instalado Wazuh Agent y se conecta al Wazuh Manager.
+```
 
             
 ### Topologia del laboratorio en GNS3
