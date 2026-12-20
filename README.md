@@ -80,7 +80,11 @@ Kali Linux se utiliza para realizar pruebas controladas de reconocimiento y segu
                            |
                     Wazuh Dashboard
 ```
+### Topologia del laboratorio en GNS3
 
+La siguiente imagen muestra la infraestructura virtual del laboratorio, con los equipos y las conexiones de red configuradas en GNS3.
+
+![Topologia GNS3](capturas/01-topologia-gns3.png)
 
 ### Componentes principales
 
@@ -108,6 +112,12 @@ Para instalar Wazuh he utilizado una maquina virtual con Ubuntu Server.
 
 He instalado Wazuh 4.12.0 utilizando el asistente de instalación oficial,que permite desplegar los componentes principales de la plataforma.
 
+### Instalacion de Wazuh Server
+
+La siguiente captura muestra el resultado de la instalacion de Wazuh en el servidor Ubuntu.
+
+![Instalacion de Wazuh](capturas/04-instalacion-wazuh-exitosa.png)
+
 La instalación incluye:
 
 - **Wazuh Manager:** recibe y analiza los eventos de seguridad.
@@ -115,6 +125,12 @@ La instalación incluye:
 - **Wazuh Dashboard:** permite visualizar la informacion y consultar las alertas.
 
 Una vez terminada la instalacion,he comprobado que los tres servicios estuvieran activos y funcionando correctamente.
+
+### Verificacion de servicios de Wazuh
+
+Se comprobo que los servicios principales de Wazuh estaban activos y funcionando correctamente en el servidor.
+
+![Servicios de Wazuh activos](capturas/07-status.wazuh-dashboard.png)
 
 ### 6.2. Acceso al Dashboard
 
@@ -262,13 +278,6 @@ Como posibles ampliaciones del laboratorio, me gustaria:
 
 ## 12. Evidencias del laboratorio
 
-### Deteccion de modificacion de archivos (FIM)
-
-![Deteccion FIM - Modificacion](capturas/20-deteccion-fim-modificacion.png)
-
-### Deteccion de eliminacion de archivos (FIM)
-
-![Deteccion FIM - Eliminacion](capturas/21-deteccion-fim-eliminacion.png)
 
 ![Topología del laboratorio](capturas/01-topologia-gns3.png)
 
@@ -279,5 +288,6 @@ Como posibles ampliaciones del laboratorio, me gustaria:
 ![Agente Debian](capturas/08-agente-debian-conectado.png)
 
 ![Alertas SSH](capturas/13-deteccion-fuerza-bruta-ssh.png)
+
 
 
