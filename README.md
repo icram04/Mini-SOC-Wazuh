@@ -100,8 +100,12 @@ Debian 13 tiene instalado Wazuh Agent y se conecta al Wazuh Manager.
 ### Topologia del laboratorio en GNS3
 
 La siguiente imagen muestra la infraestructura virtual del laboratorio, con los equipos y las conexiones de red configuradas en GNS3.
-
 ![Topologia GNS3](capturas/01-topologia-gns3.png)
+
+### Infraestructura de virtualizacion
+
+El laboratorio se ejecuta mediante VMware Workstation, donde se alojan las maquinas virtuales utilizadas para desplegar los distintos servicios y sistemas operativos. GNS3 se utiliza para diseñar y gestionar la topologia de red del laboratorio.
+![Infraestructura de virtualizacion en VMware](capturas/32-topologia-vmware.png)
 
 ### Configuracion del router MikroTik CHR
 
