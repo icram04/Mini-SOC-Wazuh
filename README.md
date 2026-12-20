@@ -70,7 +70,7 @@ Pi-hole: servidor DNS local encargado de la resolucion de nombres y el filtrado 
 ### Esquema de la infraestructura
 
 
-                    ### Esquema de la infraestructura
+                   
 
 ```text
                          INTERNET
