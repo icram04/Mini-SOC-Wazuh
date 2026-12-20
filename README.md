@@ -144,8 +144,7 @@ Se comprobo que el servicio Wazuh Indexer se encuentra activo y funcionando corr
 ### 6.2. Acceso al Dashboard
 
 Despues de completar la instalacion,he accedido a la interfaz web de Wazuh para comprobar que el panel de administracion funcionaba correctamente.
-## Accseso a interface Wazuh
-
+![Dashboard](capturas/Dashboard.png)
 
 Desde el Dashboard puedo consultar los agentes conectados,revisar los eventos de seguridad y analizar las alertas generadas.
 
