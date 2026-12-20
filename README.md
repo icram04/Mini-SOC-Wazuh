@@ -13,8 +13,6 @@ Este proyecto me ha permitido practicar tareas relacionadas con la monitorizaci√
 
 ## 2. Objetivos del proyecto
 
-## 2. Objetivos del proyecto
-
 - Instalar y configurar Wazuh.
 - Conectar un agente Debian 13 al servidor.
 - Monitorizar eventos de seguridad.
