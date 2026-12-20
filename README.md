@@ -153,15 +153,17 @@ Desde el Dashboard puedo consultar los agentes conectados,revisar los eventos de
 A continuacion,he instalado Wazuh Agent en una maquina virtual con Debian 13.
 Se verifico que el agente Debian 13 esta conectado correctamente al servidor Wazuh y que su estado aparece como activo.
 
-![Agente Debian conectado](capturas/08-agente-debian-conectado.png)
+![WAZUH-AGENTE ACTIVO (capturas/wazuh-agente-activo.png)]
 
 He configurado la conexion con el servidor Wazuh utilizando la direccin IP 10.1.1.20.
 ![IP-WAZUH](capturas/03-ip-WAZUH.png)
 
 La dirección IP del equipo Debian es 10.1.1.10.
-1[IP-DEBIAN-13](capturas/)
+1[IP-DEBIAN-13](capturasIP-DEBIAN-13.png/)
 
 Una vez realizado el registro,he comprobado desde el Dashboard que el agente aparecía conectado y activo.
+
+![Agente Debian conectado](capturas/08-agente-debian-conectado.png)
 
 ### 6.4. Comprobación de funcionamiento
 
@@ -184,6 +186,8 @@ Desde Kali Linux realice diferentes intentos de conexion SSH utilizando credenci
 El objetivo era comprobar si Wazuh podia registrar y mostrar los intentos de autenticación fallidos.
 
 **Resultado:** Wazuh recibio eventos relacionados con los intentos de acceso fallidos,que pude consultar desde el Dashboard.
+
+
 
 ### 7.2. Escaneo de red con Nmap
 
