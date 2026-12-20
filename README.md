@@ -95,6 +95,38 @@ La siguiente imagen muestra la infraestructura virtual del laboratorio, con los 
 ### Configuracion del router MikroTik CHR
 
 El laboratorio utiliza un router MikroTik CHR con RouterOS v7.20, encargado de gestionar la conectividad entre la red local y la salida a Internet.
+![Interfaces WAN y LAN del router MikroTik](capturas/24-mikrotik-interfaces.png)
+
+La interfaz WAN (ether1) proporciona la conexion hacia Internet mediante DHCP, mientras que la interfaz LAN (ether2) conecta los dispositivos de la red local.
+
+### Direccionamiento IP
+La red LAN utiliza la direccion 10.1.1.1/24 como puerta de enlace.
+![Direccionamiento IP del router MikroTik](capturas/25-mikrotik-ip-addresses.png)
+
+### Servidor DHCP
+El router dispone de un servidor DHCP para la asignacion automatica de direcciones IP a los dispositivos de la red local.
+![Configuracion del servidor DHCP](capturas/26-mikrotik-dhcp.png)
+#### DHCP Leases
+La tabla DHCP Leases permite consultar las direcciones IP asignadas a los dispositivos de la red local y comprobar sus concesiones DHCP.
+
+
+### Configuracion NAT
+Se configura una regla NAT de tipo masquerade para permitir que los dispositivos de la red local puedan acceder a Internet a traves de la interfaz WAN.
+![Configuracion NAT del router MikroTik](capturas/27-mikrotik-nat.png)
+
+### Configuracion DNS
+El router utiliza servidores DNS para la resolucion de nombres de dominio. Pi-hole proporciona el servicio DNS local y el filtrado de dominios a los dispositivos configurados para utilizarlo.
+![Configuracion DNS del router MikroTik](capturas/28-mikrotik-dns.png)
+
+### Tabla de rutas
+El router dispone de una ruta por defecto que permite dirigir el trafico de la red local hacia la salida a Internet mediante la interfaz WAN.
+![Tabla de rutas del router MikroTik](capturas/29-mikrotik-routes.png)
+
+### Configuracion NTP
+El servicio NTP permite sincronizar la hora del router con servidores horarios, manteniendo una referencia temporal coherente para los registros y eventos del laboratorio.
+![Configuracion NTP del router MikroTik](capturas/30-mikrotik-ntp.png)
+
+
 
 ### Componentes principales
 
