@@ -59,26 +59,27 @@ Kali Linux se utiliza para realizar pruebas controladas de reconocimiento y segu
 ### Esquema de la infraestructura
 
 
-                    INTERNET
-                       |
-                  MikroTik CHR
-                   10.1.1.1
-                       |
-                RED 10.1.1.0/24
-                       |
-          +------------+------------+
-          |            |            |
-          |            |            |
-      Wazuh Server  Debian 13    Kali Linux
-      10.1.1.20     10.1.1.10   10.1.1.40
-          |            |
-          |        Wazuh Agent
-          |            |
-          +------ Wazuh Manager
-                       |
-                  Wazuh Indexer
-                       |
-                 Wazuh Dashboard
+```text
+                       INTERNET
+                           |
+                      MikroTik CHR
+                       10.1.1.1
+                           |
+                    RED 10.1.1.0/24
+                           |
+          +----------------+----------------+
+          |                |                |
+     Wazuh Server      Debian 13        Kali Linux
+      10.1.1.20        10.1.1.10        10.1.1.40
+          |                |
+          |           Wazuh Agent
+          |                |
+          +-------- Wazuh Manager
+                           |
+                     Wazuh Indexer
+                           |
+                    Wazuh Dashboard
+```
 
 
 ### Componentes principales
@@ -99,9 +100,9 @@ Se utiliza para realizar pruebas de seguridad controladas,como escaneos de red y
 
 Gestiona la comunicación y el enrutamiento entre los equipos de la red.
 
-## 6. Instalacion y configuración de Wazuh
+## 6. Instalacion y configuracion de Wazuh
 
-### 6.1. Instalación del servidor
+### 6.1. Instalacion del servidor
 
 Para instalar Wazuh he utilizado una maquina virtual con Ubuntu Server.
 
@@ -141,7 +142,7 @@ Para verificar la instalación he comprobado:
 - La conexin entre el agente Debian y el servidor.
 - La recepción de eventos desde el equipo monitorizado.
   
- ## 7.Pruebas de seguridad realizadas
+ ## 7. Pruebas de seguridad realizadas
 
 Una vez que el servidor Wazuh y el agente Debian estuvieron funcionando correctamente,realice varias pruebas controladas para comprobar la capacidad de monitorizacion y deteccion del laboratorio.
 
@@ -162,16 +163,45 @@ Durante la prueba se identificaron servicios como SSH y SMB.
 **Resultado:** pude comprobar la exposición de servicios de red del equipo Debian y analizar la actividad generada durante el escaneo.
 
 ### 7.3. Monitorización de integridad de archivos (FIM)
-Tambien he trabajado con la funcionalidad File Integrity Monitoring de Wazuh.
-Esta herramienta permite vigilar archivos y directorios para detectar cambios en el sistema.
+Se ha realizado una prueba de File Integrity Monitoring (FIM) en el agente Debian 13 para comprobar la capacidad de Wazuh de detectar cambios en los archivos del sistema.
 
-Las pruebas realizadas permiten comprobar la detección de:
+Para realizar la prueba se habilito la monitorizacion en tiempo real del directorio /etc y se modifico el archivo de prueba /etc/fim-prueba.txt.
 
-- Creacion de archivos.
-- Modificacion de archivos.
-- Eliminacion de archivos.
+Wazuh detecto correctamente la modificacion y genero un evento de integridad con los siguientes datos:
 
-**Resultado:** se comprobaron eventos relacionados con cambios en los archivos monitorizados.
+Agente: Debian-13
+
+Direccion IP: 10.1.1.10
+
+Archivo modificado: /etc/fim-prueba.txt
+
+Regla: 550
+
+Nivel de alerta: 7
+
+Descripcion: Integrity checksum changed
+
+Resultado: La prueba fue satisfactoria. Wazuh detecto el cambio realizado en el archivo y registro el evento en el modulo File Integrity Monitoring.
+
+7.3.a Prueba de eliminacion de archivos (FIM)
+
+Para completar las pruebas de integridad se elimino el archivo /etc/fim-prueba.txt desde el agente Debian 13.
+
+Wazuh detecto correctamente la eliminacion y genero el siguiente evento:
+
+Agente: Debian-13
+
+Direccion IP: 10.1.1.10
+
+Archivo eliminado: /etc/fim-prueba.txt
+
+Regla: 553
+
+Nivel de alerta: 7
+
+Descripcion: File deleted.
+
+Resultado: La prueba fue satisfactoria. Wazuh detecto y registro la eliminacion del archivo monitorizado.
 
 ### 7.4. Analisis de eventos mediante Threat Hunting
 
@@ -179,68 +209,65 @@ Utilice la sección Threat Hunting del Dashboard para consultar y analizar los e
 Esta herramienta permite filtrar eventos,revisar detalles y localizar actividad relacionada con posibles incidentes de seguridad.
 
 ## 8. Resultados obtenidos
-Despues de completar la configuracion y las pruebas,he conseguido:
+
+Despues de completar la configuracion y las pruebas, he conseguido:
 
 - Instalar y poner en funcionamiento Wazuh 4.12.0.
 - Conectar correctamente el agente Debian 13.
 - Centralizar los eventos de seguridad en el servidor Wazuh.
 - Detectar intentos de autenticacion SSH fallidos.
 - Realizar un escaneo de reconocimiento de red con Nmap.
-- Comprobar la monitorización de integridad de archivos mediante FIM.
+- Comprobar la monitorizacion de integridad de archivos mediante FIM, realizando pruebas de modificacion de archivos.
 - Consultar y analizar eventos desde Threat Hunting.
 
 El laboratorio funciona correctamente y permite realizar pruebas de monitorizacion y analisis de eventos de seguridad.
 
 ## 9. Conocimientos adquiridos
 
-Durante este proyecto he adquirido experiencia práctica en:
+Durante este proyecto he adquirido experiencia practica en:
 
-- Instalación y configuración de Wazuh.
+- Instalacion y configuracion de Wazuh.
 - Administracion basica de Linux.
 - Configuracion de agentes de monitorizacion.
-- Análisis de eventos y alertas de seguridad.
+- Analisis de eventos y alertas de seguridad.
 - Monitorizacion de integridad de archivos (FIM).
 - Reconocimiento de red con Nmap.
+- Analisis de intentos de autenticacion SSH.
+- Consulta y analisis de eventos desde Threat Hunting.
 - Configuracion de redes virtuales.
 - Uso de VMware Workstation y GNS3.
 
-## 10. Conclusión
+## 10. Conclusion
 
-Con este proyecto he podido construir mi propio laboratorio de monitorizacion de seguridad utilizando Wazuh.
-He aprendido como conectar equipos a un servidor centralizado,generar eventos de seguridad y consultar alertas para identificar actividades sospechosas.
-Ha sido una experiencia practica que me ha permitido reforzar mis conocimientos de Linux,redes y ciberseguridad,y dar un paso mas en mi formacion como tecnico de ciberseguridad.
+Con este proyecto he podido construir y configurar mi propio laboratorio de monitorizacion de seguridad utilizando Wazuh.
+
+He aprendido a conectar diferentes equipos a un servidor centralizado, generar eventos de seguridad y consultar alertas para identificar posibles actividades sospechosas.
+
+Ha sido una experiencia practica que me ha permitido reforzar mis conocimientos de Linux, redes y ciberseguridad, y dar un paso mas en mi formacion como tecnico de ciberseguridad.
 
 ## 11. Mejoras futuras
 
-Como posibles ampliaciones del laboratorio,me gustaría:
+Como posibles ampliaciones del laboratorio, me gustaria:
 
 - Integrar Suricata para monitorizar el trafico de red.
 - Crear reglas de deteccion personalizadas.
 - Incorporar mas equipos al sistema de monitorizacion.
 - Mejorar el analisis y la respuesta ante incidentes.
 
+---
+
 **Proyecto personal:** Mini SOC con Wazuh  
-**Versión:** Wazuh 4.12.0  
+**Version:** Wazuh 4.12.0  
 **Entorno:** VMware Workstation y GNS3
 
 ## 12. Evidencias del laboratorio
 
-
-
 ![Topología del laboratorio](capturas/01-topologia-gns3.png)
-
-
 
 ![Instalación de Wazuh](capturas/04-instalacion-wazuh-exitosa.png)
 
-
-
 ![Dashboard de Wazuh](capturas/07-status.wazuh-dashboard.png)
 
-
-
 ![Agente Debian](capturas/08-agente-debian-conectado.png)
-
-
 
 ![Alertas SSH](capturas/13-deteccion-fuerza-bruta-ssh.png)
