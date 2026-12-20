@@ -59,39 +59,42 @@ Kali Linux se utiliza para realizar pruebas controladas de reconocimiento y segu
 
 Pi-hole: servidor DNS local encargado de la resolucion de nombres y el filtrado de dominios en la red del laboratorio.
 
-![Panel principal de Pi-hole](capturas/dashboard-pihole.png)
-![Registro de consultas DNS de Pi-hole](capturas/pihole-query-log.png)
+
   
 
 ### Esquema de la infraestructura
 
 
-```text
-                       INTERNET
-                           |
-                      MikroTik CHR
-                       10.1.1.1
-                           |
+                         INTERNET
+                            |
+                       MikroTik CHR
+                        10.1.1.1
+                            |
                     RED 10.1.1.0/24
-                           |
-          +----------------+----------------+
-          |                |                |
-     Wazuh Server      Debian 13        Kali Linux
-      10.1.1.20        10.1.1.10        10.1.1.40
-          |                |
-          |           Wazuh Agent
-          |                |
-          +-------- Wazuh Manager
-                           |
-                     Wazuh Indexer
-                           |
-                    Wazuh Dashboard
-```
+                            |
+       +--------------------+--------------------+
+       |          |          |          |         |
+  Wazuh Server  Debian 13  Kali Linux  Pi-hole
+   10.1.1.20    10.1.1.10  10.1.1.40  10.1.1.254
+       |          |
+       |      Wazuh Agent
+       |          |
+       +--- Wazuh Manager
+                  |
+             Wazuh Indexer
+                  |
+            Wazuh Dashboard  
+
+            
 ### Topologia del laboratorio en GNS3
 
 La siguiente imagen muestra la infraestructura virtual del laboratorio, con los equipos y las conexiones de red configuradas en GNS3.
 
 ![Topologia GNS3](capturas/01-topologia-gns3.png)
+
+### Configuracion del router MikroTik CHR
+
+El laboratorio utiliza un router MikroTik CHR con RouterOS v7.20, encargado de gestionar la conectividad entre la red local y la salida a Internet.
 
 ### Componentes principales
 
@@ -108,6 +111,8 @@ Se utiliza para realizar pruebas de seguridad controladas,como escaneos de red y
 
 **Pi-hole**
 Proporciona el servicio DNS a los dispositivos de la red local y permite aplicar filtrado de dominios.
+![Panel principal de Pi-hole](capturas/dashboard-pihole.png)
+![Registro de consultas DNS de Pi-hole](capturas/pihole-query-log.png)
 
 
 **MikroTik CHR**
