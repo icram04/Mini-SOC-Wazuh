@@ -262,6 +262,14 @@ Como posibles ampliaciones del laboratorio, me gustaria:
 
 ## 12. Evidencias del laboratorio
 
+### Deteccion de modificacion de archivos (FIM)
+
+![Deteccion FIM - Modificacion](capturas/20-deteccion-fim-modificacion.png)
+
+### Deteccion de eliminacion de archivos (FIM)
+
+![Deteccion FIM - Eliminacion](capturas/21-deteccion-fim-eliminacion.png)
+
 ![Topología del laboratorio](capturas/01-topologia-gns3.png)
 
 ![Instalación de Wazuh](capturas/04-instalacion-wazuh-exitosa.png)
