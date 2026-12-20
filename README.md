@@ -130,7 +130,8 @@ Se configura una regla NAT de tipo masquerade para permitir que los dispositivos
 
 ### Configuracion DNS
 El router utiliza servidores DNS para la resolucion de nombres de dominio. Pi-hole proporciona el servicio DNS local y el filtrado de dominios a los dispositivos configurados para utilizarlo.
-![Configuracion DNS del router MikroTik](capturas
+![Configuracion DNS del router MikroTik](capturas/28-mikrotik-dns.png)
+![Configuracion DNS del router MikroTik](capturas/33-mikrotik-dns1.png)
 
 ### Tabla de rutas
 El router dispone de una ruta por defecto que permite dirigir el trafico de la red local hacia la salida a Internet mediante la interfaz WAN.
