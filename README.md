@@ -187,20 +187,23 @@ El objetivo era comprobar si Wazuh podia registrar y mostrar los intentos de aut
 
 **Resultado:** Wazuh recibio eventos relacionados con los intentos de acceso fallidos,que pude consultar desde el Dashboard.
 
-
+![Deteccion de intentos fallidos SSH](capturas/13-deteccion-intentos-fallidos-ssh.png)
 
 ### 7.2. Escaneo de red con Nmap
 
 Utilice Nmap desde Kali Linux para realizar un escaneo del equipo Debian.
 El objetivo era identificar los puertos y servicios que estaban disponibles en el equipo monitorizado.
 Durante la prueba se identificaron servicios como SSH y SMB.
+![Escaneo Kali-Linux](capturas/12-nmap-ecaneo-KALI.png)
 
 **Resultado:** pude comprobar la exposición de servicios de red del equipo Debian y analizar la actividad generada durante el escaneo.
+
 
 ### 7.3. Monitorización de integridad de archivos (FIM)
 Se ha realizado una prueba de File Integrity Monitoring (FIM) en el agente Debian 13 para comprobar la capacidad de Wazuh de detectar cambios en los archivos del sistema.
 
 Para realizar la prueba se habilito la monitorizacion en tiempo real del directorio /etc y se modifico el archivo de prueba /etc/fim-prueba.txt.
+![Deteccion de modificacion de archivos mediante FIM](capturas/20-deteccion-fim-modificacion.png)
 
 Wazuh detecto correctamente la modificacion y genero un evento de integridad con los siguientes datos:
 
@@ -218,9 +221,10 @@ Descripcion: Integrity checksum changed
 
 Resultado: La prueba fue satisfactoria. Wazuh detecto el cambio realizado en el archivo y registro el evento en el modulo File Integrity Monitoring.
 
-7.3.a Prueba de eliminacion de archivos (FIM)
+## 7.3.a Prueba de eliminacion de archivos (FIM)
 
 Para completar las pruebas de integridad se elimino el archivo /etc/fim-prueba.txt desde el agente Debian 13.
+![Deteccion de eliminacion de archivos mediante FIM](capturas/21-deteccion-fim-eliminacion.png)
 
 Wazuh detecto correctamente la eliminacion y genero el siguiente evento:
 
@@ -242,6 +246,7 @@ Resultado: La prueba fue satisfactoria. Wazuh detecto y registro la eliminacion 
 
 Utilice la sección Threat Hunting del Dashboard para consultar y analizar los eventos recibidos por Wazuh.
 Esta herramienta permite filtrar eventos,revisar detalles y localizar actividad relacionada con posibles incidentes de seguridad.
+![THREAT HUNTING](capturas/15-threat-hunting-eventos.png)
 
 ## 8. Resultados obtenidos
 
@@ -304,9 +309,25 @@ Como posibles ampliaciones del laboratorio, me gustaria:
 
 ![Dashboard de Wazuh](capturas/07-status.wazuh-dashboard.png)
 
+![Wazuh Manager](capturas/05-wazuh-manager.png)
+
+![Wazuh Indexer](capturas/06-wazuh-indexer.png)
+
 ![Agente Debian](capturas/08-agente-debian-conectado.png)
 
+![WAZUH-AGENTE ACTIVO (capturas/wazuh-agente-activo.png)]
+
 ![Alertas SSH](capturas/13-deteccion-fuerza-bruta-ssh.png)
+
+![Escaneo Kali-Linux](capturas/12-nmap-ecaneo-KALI.png)
+
+![Deteccion de modificacion de archivos mediante FIM](capturas/20-deteccion-fim-modificacion.png)
+
+
+![Deteccion de eliminacion de archivos mediante FIM](capturas/21-deteccion-fim-eliminacion.png)
+
+
+
 
 
 
