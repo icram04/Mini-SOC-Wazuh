@@ -151,10 +151,15 @@ Desde el Dashboard puedo consultar los agentes conectados,revisar los eventos de
 ### 6.3. Configuracion del agente Debian 13
 
 A continuacion,he instalado Wazuh Agent en una maquina virtual con Debian 13.
+Se verifico que el agente Debian 13 esta conectado correctamente al servidor Wazuh y que su estado aparece como activo.
+
+![Agente Debian conectado](capturas/08-agente-debian-conectado.png)
 
 He configurado la conexion con el servidor Wazuh utilizando la direccin IP 10.1.1.20.
+![IP-WAZUH](capturas/03-ip-WAZUH.png)
 
 La dirección IP del equipo Debian es 10.1.1.10.
+1[IP-DEBIAN-13](capturas/)
 
 Una vez realizado el registro,he comprobado desde el Dashboard que el agente aparecía conectado y activo.
 
