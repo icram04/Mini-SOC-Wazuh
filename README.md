@@ -130,11 +130,22 @@ Una vez terminada la instalacion,he comprobado que los tres servicios estuvieran
 
 Se comprobo que los servicios principales de Wazuh estaban activos y funcionando correctamente en el servidor.
 
+### Verificacion de Wazuh Dashbord
 ![Servicios de Wazuh activos](capturas/07-status.wazuh-dashboard.png)
+
+### Verificacion de Wazuh Manager
+Se comprobo que el servicio Wazuh Manager se encuentra activo y funcionando correctamente.
+![Wazuh Manager](capturas/05-wazuh-manager.png)
+
+### Verificacion de Wazuh Indexer
+Se comprobo que el servicio Wazuh Indexer se encuentra activo y funcionando correctamente.
+![Wazuh Indexer](capturas/06-wazuh-indexer.png)
 
 ### 6.2. Acceso al Dashboard
 
 Despues de completar la instalacion,he accedido a la interfaz web de Wazuh para comprobar que el panel de administracion funcionaba correctamente.
+## Accseso a interface Wazuh
+
 
 Desde el Dashboard puedo consultar los agentes conectados,revisar los eventos de seguridad y analizar las alertas generadas.
 
