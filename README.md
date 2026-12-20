@@ -57,7 +57,11 @@ El servidor Wazuh centraliza la informacion recibida del agente instalado en Deb
 
 Kali Linux se utiliza para realizar pruebas controladas de reconocimiento y seguridad.
 
-- Pi-hole: servidor DNS local encargado de la resolucion de nombres y el filtrado de dominios en la red del laboratorio.
+Pi-hole: servidor DNS local encargado de la resolucion de nombres y el filtrado de dominios en la red del laboratorio.
+
+![Panel principal de Pi-hole](capturas/dashboard-pihole.png)
+![Registro de consultas DNS de Pi-hole](capturas/pihole-query-log.png)
+  
 
 ### Esquema de la infraestructura
 
