@@ -280,11 +280,4 @@ Como posibles ampliaciones del laboratorio, me gustaria:
 
 ![Alertas SSH](capturas/13-deteccion-fuerza-bruta-ssh.png)
 
-## Deteccion de modificacion de archivos mediante FIM
 
-La siguiente captura muestra el evento generado por Wazuh al detectar la modificacion del archivo /etc/fim-prueba.txt.
-
-
-## Deteccion de eliminacion de archivos mediante FIM
-
-La siguiente captura muestra el evento generado por Wazuh al detectar la eliminacion del archivo /etc/fim-prueba.txt.
