@@ -34,7 +34,7 @@ Para construir el laboratorio he utilizado las siguientes herramientas:
 | Debian 13 | Equipo monitorizado |
 | Kali Linux | Maquina para realizar pruebas |
 | Wazuh 4.12.0 | Monitorizacion y deteccion de eventos |
-| Pi-hole: servidor DNS utilizado para la resolucion de nombres y el filtrado de dominios.
+| Pi-hole: | Servidor DNS utilizado para la resolucion de nombres y el filtrado de dominios.
 
 ## 4. Direccionamiento IP
 
