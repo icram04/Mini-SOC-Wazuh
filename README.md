@@ -13,6 +13,8 @@ Este proyecto me ha permitido practicar tareas relacionadas con la monitorizaci√
 
 ## 2. Objetivos del proyecto
 
+## 2. Objetivos del proyecto
+
 - Instalar y configurar Wazuh.
 - Conectar un agente Debian 13 al servidor.
 - Monitorizar eventos de seguridad.
@@ -20,6 +22,9 @@ Este proyecto me ha permitido practicar tareas relacionadas con la monitorizaci√
 - Realizar pruebas de reconocimiento de red con Nmap.
 - Comprobar la monitorizacion de integridad de archivos (FIM).
 - Analizar los eventos desde el Dashboard de Wazuh.
+- Configurar un router MikroTik CHR para gestionar la red local y proporcionar conectividad a Internet.
+- Implementar Pi-hole como servidor DNS local para la resolucion de nombres y el filtrado de dominios.
+- Configurar y documentar servicios de red como DHCP, NAT y NTP.
 
 ## 3. Entorno de trabajo
 
