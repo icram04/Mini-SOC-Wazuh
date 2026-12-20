@@ -34,6 +34,7 @@ Para construir el laboratorio he utilizado las siguientes herramientas:
 | Debian 13 | Equipo monitorizado |
 | Kali Linux | Maquina para realizar pruebas |
 | Wazuh 4.12.0 | Monitorizacion y deteccion de eventos |
+| Pi-hole: servidor DNS utilizado para la resolucion de nombres y el filtrado de dominios.
 
 ## 4. Direccionamiento IP
 
@@ -45,7 +46,7 @@ La red del laboratorio utiliza el segmento 10.1.1.0/24.
 | Wazuh Server | 10.1.1.20 |
 | Debian 13 | 10.1.1.10 |
 | Kali Linux | 10.1.1.40 |
-
+| Pi-Hole | 10.1.1.254 |
 Las direcciones corresponden a la configuración del laboratorio.
 
 ## 5. Arquitectura del laboratorio
@@ -55,6 +56,8 @@ El laboratorio esta formado por varias maquinas virtuales conectadas mediante un
 El servidor Wazuh centraliza la informacion recibida del agente instalado en Debian 13.Desde el Dashboard puedo consultar los eventos y analizar las alertas generadas durante las pruebas.
 
 Kali Linux se utiliza para realizar pruebas controladas de reconocimiento y seguridad.
+
+- Pi-hole: servidor DNS local encargado de la resolucion de nombres y el filtrado de dominios en la red del laboratorio.
 
 ### Esquema de la infraestructura
 
@@ -97,8 +100,11 @@ Es el servidor central del laboratorio.Recibe y analiza los eventos enviados por
 Es el equipo monitorizado.Tiene instalado Wazuh Agent,que recopila informacion del sistema y la envia al servidor.
 
 **Kali Linux**
-
 Se utiliza para realizar pruebas de seguridad controladas,como escaneos de red y pruebas de autenticacion.
+
+**Pi-hole**
+Proporciona el servicio DNS a los dispositivos de la red local y permite aplicar filtrado de dominios.
+
 
 **MikroTik CHR**
 
